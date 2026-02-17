@@ -1,0 +1,24 @@
+.sidebar {
+  min-height: 100vh;       /* full height sidebar */
+  width: 220px;            /* fixed width */
+  border-right: 1px solid #ddd;
+  padding: 0 !important; 
+  height: 100%
+}
+
+.sidebar .nav-link {
+  color: #333;
+  padding: 0.5rem 1rem;
+  transition: background 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+  background: #f0f0f0;
+  border-radius: 5px;
+}
+
+.sidebar .nav-link.active {
+  background: #007bff;
+  color: #fff !important;
+  border-radius: 5px;
+}

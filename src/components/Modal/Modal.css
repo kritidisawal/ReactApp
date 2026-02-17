@@ -1,0 +1,9 @@
+/* Optional: add custom width or shadow if you want to override Bootstrap defaults */
+.modal-dialog {
+  max-width: 400px; /* shrink modal width */
+}
+
+.modal-content {
+  border-radius: 10px; /* rounded corners */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2); /* stronger shadow */
+}

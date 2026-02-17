@@ -1,0 +1,24 @@
+/* Card wrapper for the table */
+.user-table-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  width: 100%;
+}
+
+/* Header with search + button */
+.user-table-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+/* Search input styling */
+.user-table-header input {
+  padding: 0.5rem 0.75rem;
+  width: 220px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.9rem;
+}
